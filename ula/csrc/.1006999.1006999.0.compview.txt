@@ -1,0 +1,6 @@
+{"comelab":{"timestamp_begin":1779493465.986719025, "rt":1.34, "ut":0.75, "st":0.70}}
+{"SNPS_VCS_INTERNAL_ROOT_START_TIME": 1779493465.645722018}
+{"VCS_COMP_START_TIME": 1779493465.645722018}
+{"VCS_COMP_END_TIME": 1779493467.382084985}
+{"VCS_USER_OPTIONS": "-full64 -debug_access+all -kdb tb_ula"}
+{"kdb": {"elabcom_name":"<Kdbresolver>", "log_dir":"simv.daidir/kdbresolverLog"}}
