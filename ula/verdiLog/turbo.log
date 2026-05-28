@@ -1,0 +1,4 @@
+Command Line: /Tools/synopsys/verdi/X-2025.06-SP2/platform/LINUXAMD64/bin/Novas -ssf waves.fsdb
+uname(Linux microeletronica 4.18.0-477.27.1.el8_8.x86_64 #1 SMP Thu Aug 31 10:29:22 EDT 2023 x86_64)
+KdbImportParallelMixAllLib time 0.003147 0.000889 0.002893 delta 2658304 2658304 total 1271300096 1271300096
+au time 57.140158 3.783035 0.328419 delta 269123584 269123584 total 1349074944 1349074944
